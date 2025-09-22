@@ -1,0 +1,237 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Luxury Hotel Design System - Fortune Park Palampur
+   All colors MUST be HSL. Rich animations and gradients for premium feel.
+*/
+
+@layer base {
+  :root {
+    /* Base Colors */
+    --background: 0 0% 100%;
+    --foreground: 210 20% 15%;
+
+    /* Card System */
+    --card: 0 0% 100%;
+    --card-foreground: 210 20% 15%;
+
+    /* Popover */
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 20% 15%;
+
+    /* Primary - Luxury Teal/Forest Green */
+    --primary: 175 45% 25%;
+    --primary-light: 175 45% 35%;
+    --primary-foreground: 0 0% 98%;
+
+    /* Secondary - Warm Gold */
+    --secondary: 45 95% 75%;
+    --secondary-dark: 45 85% 65%;
+    --secondary-foreground: 210 20% 15%;
+
+    /* Luxury Accent - Deep Teal */
+    --accent: 180 50% 30%;
+    --accent-light: 180 45% 40%;
+    --accent-foreground: 0 0% 98%;
+
+    /* Muted Tones */
+    --muted: 210 15% 95%;
+    --muted-dark: 210 15% 85%;
+    --muted-foreground: 210 15% 45%;
+
+    /* Status Colors */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    /* Borders & Inputs */
+    --border: 210 15% 90%;
+    --input: 210 15% 95%;
+    --ring: 175 45% 25%;
+
+    /* Luxury Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(175 45% 25%), hsl(175 45% 35%));
+    --gradient-secondary: linear-gradient(135deg, hsl(45 95% 75%), hsl(45 85% 65%));
+    --gradient-hero: linear-gradient(135deg, hsl(175 45% 25% / 0.9), hsl(180 50% 30% / 0.8));
+    --gradient-luxury: linear-gradient(45deg, hsl(175 45% 25%), hsl(45 95% 75%), hsl(175 45% 25%));
+
+    /* Shadows */
+    --shadow-luxury: 0 25px 50px -12px hsl(175 45% 25% / 0.25);
+    --shadow-elegant: 0 10px 30px -10px hsl(175 45% 25% / 0.3);
+    --shadow-soft: 0 4px 20px -4px hsl(175 45% 25% / 0.15);
+
+    /* Animation Variables */
+    --transition-luxury: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --animation-float: float 6s ease-in-out infinite;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark Mode - Luxury Night Theme */
+    --background: 210 20% 8%;
+    --foreground: 0 0% 95%;
+
+    --card: 210 20% 10%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 210 20% 10%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 175 45% 35%;
+    --primary-light: 175 45% 45%;
+    --primary-foreground: 0 0% 98%;
+
+    --secondary: 45 85% 65%;
+    --secondary-dark: 45 75% 55%;
+    --secondary-foreground: 210 20% 15%;
+
+    --accent: 180 45% 40%;
+    --accent-light: 180 45% 50%;
+    --accent-foreground: 0 0% 98%;
+
+    --muted: 210 15% 15%;
+    --muted-dark: 210 15% 20%;
+    --muted-foreground: 210 15% 65%;
+
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 210 15% 20%;
+    --input: 210 15% 15%;
+    --ring: 175 45% 35%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+
+  /* Luxury Typography */
+  .font-luxury-serif {
+    font-family: 'Playfair Display', serif;
+  }
+
+  .font-luxury-sans {
+    font-family: 'Inter', sans-serif;
+  }
+
+  /* Custom Animations */
+  @keyframes float {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-20px) rotate(2deg); }
+  }
+
+  @keyframes fadeInUp {
+    0% { opacity: 0; transform: translateY(30px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes slideInLeft {
+    0% { opacity: 0; transform: translateX(-50px); }
+    100% { opacity: 1; transform: translateX(0); }
+  }
+
+  @keyframes slideInRight {
+    0% { opacity: 0; transform: translateX(50px); }
+    100% { opacity: 1; transform: translateX(0); }
+  }
+
+  @keyframes scaleIn {
+    0% { opacity: 0; transform: scale(0.8); }
+    100% { opacity: 1; transform: scale(1); }
+  }
+
+  @keyframes shimmer {
+    0% { background-position: -200px 0; }
+    100% { background-position: calc(200px + 100%) 0; }
+  }
+
+  /* Animation Classes */
+  .animate-float {
+    animation: var(--animation-float);
+  }
+
+  .animate-fade-in-up {
+    animation: fadeInUp 0.8s ease-out;
+  }
+
+  .animate-slide-in-left {
+    animation: slideInLeft 0.8s ease-out;
+  }
+
+  .animate-slide-in-right {
+    animation: slideInRight 0.8s ease-out;
+  }
+
+  .animate-scale-in {
+    animation: scaleIn 0.6s ease-out;
+  }
+
+  .animate-shimmer {
+    background: linear-gradient(110deg, transparent 40%, hsl(var(--secondary)) 50%, transparent 60%);
+    background-size: 200px 100%;
+    animation: shimmer 2s infinite;
+  }
+
+  /* Luxury Interactive Elements */
+  .luxury-hover {
+    transition: var(--transition-luxury);
+  }
+
+  .luxury-hover:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-luxury);
+  }
+
+  /* Parallax Effect */
+  .parallax {
+    transform: translate3d(0, 0, 0);
+    will-change: transform;
+  }
+
+  /* Gradient Text */
+  .gradient-text {
+    background: var(--gradient-luxury);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Glass Effect */
+  .glass-effect {
+    backdrop-filter: blur(20px);
+    background: hsl(var(--background) / 0.8);
+    border: 1px solid hsl(var(--border) / 0.2);
+  }
+}
